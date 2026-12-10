@@ -19,37 +19,37 @@
 
   <!-- Stacked Language Progress Bar -->
   <g clip-path="url(#bar-clip)">
-    <rect x="20.00" y="22.0" width="110.31" height="10.0" fill="#f1e05a"/>
-    <rect x="130.31" y="22.0" width="88.98" height="10.0" fill="#00ADD8"/>
-    <rect x="219.29" y="22.0" width="51.30" height="10.0" fill="#3572A5"/>
-    <rect x="270.59" y="22.0" width="38.25" height="10.0" fill="#563d7c"/>
-    <rect x="308.84" y="22.0" width="8.28" height="10.0" fill="#e34c26"/>
-    <rect x="317.12" y="22.0" width="2.88" height="10.0" fill="#3178c6"/>
+    <rect x="20.00" y="22.0" width="104.34" height="10.0" fill="#00ADD8"/>
+    <rect x="124.34" y="22.0" width="90.93" height="10.0" fill="#f1e05a"/>
+    <rect x="215.27" y="22.0" width="44.94" height="10.0" fill="#3572A5"/>
+    <rect x="260.21" y="22.0" width="31.74" height="10.0" fill="#563d7c"/>
+    <rect x="291.95" y="22.0" width="20.94" height="10.0" fill="#3178c6"/>
+    <rect x="312.89" y="22.0" width="7.11" height="10.0" fill="#e34c26"/>
   </g>
 
   <!-- Compact 2-Column Legend -->
   <g transform="translate(20, 58)">
-    <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-    <text class="lang-name" x="16" y="0">JavaScript <tspan class="lang-pct">36.77%</tspan></text>
+    <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
+    <text class="lang-name" x="16" y="0">Go <tspan class="lang-pct">34.78%</tspan></text>
   </g>
   <g transform="translate(175, 58)">
-    <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
-    <text class="lang-name" x="16" y="0">Go <tspan class="lang-pct">29.66%</tspan></text>
+    <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+    <text class="lang-name" x="16" y="0">JavaScript <tspan class="lang-pct">30.31%</tspan></text>
   </g>
   <g transform="translate(20, 86)">
     <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
-    <text class="lang-name" x="16" y="0">Python <tspan class="lang-pct">17.10%</tspan></text>
+    <text class="lang-name" x="16" y="0">Python <tspan class="lang-pct">14.98%</tspan></text>
   </g>
   <g transform="translate(175, 86)">
     <circle cx="5" cy="-4" r="5" fill="#563d7c"/>
-    <text class="lang-name" x="16" y="0">CSS <tspan class="lang-pct">12.75%</tspan></text>
+    <text class="lang-name" x="16" y="0">CSS <tspan class="lang-pct">10.58%</tspan></text>
   </g>
   <g transform="translate(20, 114)">
-    <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-    <text class="lang-name" x="16" y="0">HTML <tspan class="lang-pct">2.76%</tspan></text>
+    <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
+    <text class="lang-name" x="16" y="0">TypeScript <tspan class="lang-pct">6.98%</tspan></text>
   </g>
   <g transform="translate(175, 114)">
-    <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-    <text class="lang-name" x="16" y="0">TypeScript <tspan class="lang-pct">0.96%</tspan></text>
+    <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
+    <text class="lang-name" x="16" y="0">HTML <tspan class="lang-pct">2.37%</tspan></text>
   </g>
 </svg>
