@@ -13,28 +13,28 @@
   "uptime": "1 year",
   "top_languages": [
     {
-      "name": "Go",
-      "percentage": 34.78
-    },
-    {
       "name": "JavaScript",
-      "percentage": 30.31
+      "percentage": 61.91
     },
     {
-      "name": "Python",
-      "percentage": 14.98
-    },
-    {
-      "name": "CSS",
-      "percentage": 10.58
+      "name": "Go",
+      "percentage": 31.12
     },
     {
       "name": "TypeScript",
-      "percentage": 6.98
+      "percentage": 3.86
     },
     {
-      "name": "HTML",
-      "percentage": 2.37
+      "name": "CSS",
+      "percentage": 2.01
+    },
+    {
+      "name": "Solidity",
+      "percentage": 0.56
+    },
+    {
+      "name": "Shell",
+      "percentage": 0.54
     }
   ]
 }
